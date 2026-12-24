@@ -2,64 +2,62 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#050505">
-
-<title>sandep</title>
+<title>TH Gold Signals</title>
 
 <!-- META PIXEL -->
 <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;n=f.fbq=function(){
 n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;
 n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)
-}(window, document,'script',
+}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 
-fbq('init', '466494854649');
-fbq('track', 'PageView');
+fbq('init','466494854649');
+fbq('track','PageView');
 </script>
 
 <noscript>
 <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=466494854649&ev=PageView&noscript=1"/>
+src="https://www.facebook.com/tr?id=466494854649&ev=PageView&noscript=1">
 </noscript>
-<!-- END PIXEL -->
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box}
 
 body{
-background:#000;
+background:#030303;
 color:#fff;
 font-family:Arial,sans-serif;
+min-height:100vh;
 }
 
 .main{
 width:100%;
-max-width:500px;
-min-height:100vh;
+max-width:430px;
+min-height:100svh;
 margin:auto;
-padding:35px 22px;
+padding:clamp(15px,4vh,30px) 18px 15px;
 text-align:center;
-background:radial-gradient(ellipse at top,#292929,#080808 55%,#000);
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+background:radial-gradient(ellipse at top,#292929,#090909 55%,#000);
 }
 
 .logo{
-width:190px;
-height:190px;
-margin:5px auto 35px;
-border:5px solid #bbb;
+width:clamp(125px,38vw,165px);
+height:clamp(125px,38vw,165px);
+margin:0 auto 20px;
+border:4px solid #aaa;
 border-radius:50%;
-padding:6px;
+padding:5px;
 box-shadow:0 0 20px #777;
 overflow:hidden;
 }
@@ -72,122 +70,131 @@ border-radius:50%;
 }
 
 .small-title{
-font-size:18px;
+font-size:14px;
+letter-spacing:5px;
 font-weight:bold;
-letter-spacing:7px;
-color:#ccc;
-margin-bottom:15px;
+color:#bbb;
+margin-bottom:12px;
 }
 
 h1{
-font-size:clamp(28px,8vw,43px);
+font-size:clamp(27px,8vw,37px);
 font-weight:900;
-letter-spacing:2px;
-text-transform:uppercase;
+letter-spacing:1px;
+line-height:1.2;
 }
 
 .description{
-margin:35px auto 48px;
-font-size:20px;
-line-height:1.65;
-font-weight:600;
+font-size:16px;
+line-height:1.5;
 color:#bbb;
+margin:22px auto 25px;
+max-width:340px;
 }
 
 .telegram-btn{
+width:100%;
+min-height:72px;
 display:flex;
 align-items:center;
 justify-content:center;
-gap:15px;
-width:100%;
-min-height:100px;
-padding:20px 10px;
-background:linear-gradient(180deg,#fff,#999);
-border-radius:27px;
-color:#080808;
-text-decoration:none;
-font-size:24px;
+gap:12px;
+background:linear-gradient(180deg,#fff,#aaa);
+border-radius:19px;
+color:#050505;
+font-size:21px;
 font-weight:900;
-box-shadow:0 8px 25px #222;
+text-decoration:none;
+box-shadow:0 5px 20px #333;
 }
 
 .telegram-btn svg{
-width:34px;
-height:34px;
+width:27px;
+height:27px;
 fill:#000;
+}
+
+.timer-title{
+font-size:14px;
+color:#aaa;
+margin-top:25px;
+letter-spacing:2px;
 }
 
 .timer{
 display:flex;
 justify-content:center;
 align-items:center;
-gap:15px;
-margin:45px auto 55px;
+gap:12px;
+margin:12px auto 20px;
 }
 
 .time-box{
-width:138px;
-padding:15px 8px;
-border:2px solid #444;
-border-radius:25px;
-background:#111;
+width:105px;
+padding:10px 5px;
+border:1px solid #555;
+border-radius:15px;
+background:#141414;
 }
 
 .time-box span{
 display:block;
-font-size:48px;
+font-size:38px;
 font-weight:900;
 }
 
 .time-box small{
-font-size:15px;
-letter-spacing:4px;
+font-size:11px;
+letter-spacing:3px;
 color:#aaa;
 }
 
 .colon{
-font-size:35px;
+font-size:28px;
 color:#aaa;
 }
 
 .footer{
-margin-top:40px;
+border-top:1px solid #333;
+padding-top:13px;
 color:#999;
-font-size:15px;
-line-height:2.2;
+font-size:12px;
+line-height:2;
 }
 
 .footer a{
-color:#aaa;
+color:#bbb;
 text-decoration:none;
-margin:0 6px;
-font-weight:bold;
+margin:0 5px;
 }
 
 .copyright{
-margin-top:20px;
-font-size:15px;
 color:#777;
+margin-top:5px;
 }
 
 .ads{
-margin-top:20px;
+margin-top:7px;
 color:#aaa;
-font-size:16px;
+font-size:13px;
 }
 
 .ads strong{
-display:block;
-color:#ddd;
-margin-top:4px;
+color:#fff;
 }
 
-@media(max-width:380px){
-.logo{width:160px;height:160px}
-.description{font-size:17px}
-.telegram-btn{font-size:20px;min-height:80px}
-.time-box{width:115px}
-.time-box span{font-size:42px}
+.ads a{
+color:#fff;
+text-decoration:none;
+}
+
+@media(max-height:650px){
+.main{padding-top:12px}
+.logo{width:110px;height:110px;margin-bottom:12px}
+.description{margin:12px auto;font-size:14px}
+.timer-title{margin-top:12px}
+.timer{margin:8px auto 12px}
+.time-box span{font-size:30px}
 }
 </style>
 </head>
@@ -196,92 +203,97 @@ margin-top:4px;
 
 <div class="main">
 
-<!-- CHANGE LOGO: logo.png -->
+<div>
+<!-- CHANGE PHOTO: logo.png -->
 <div class="logo">
 <img src="logo.png" alt="Channel Logo">
 </div>
 
-<!-- CHANGE CHANNEL NAME -->
 <div class="small-title">TELEGRAM CHANNEL</div>
-
 <h1>School trading Sandip</h1>
 
-<!-- CHANGE DESCRIPTION -->
 <p class="description">
-Market insights, research and educational
-updates — straight to your phone.
+Stock Market Education, Market Research
+and Informational Updates.
 </p>
 
-<!-- TELEGRAM BUTTON -->
+<!-- TELEGRAM LINK -->
 <a class="telegram-btn"
 href="https://t.me/+p8QlZU1mcV9jNDNl"
 target="_blank"
 rel="noopener noreferrer"
-onclick="if(typeof fbq==='function'){fbq('track','Lead');}">
+onclick="if(typeof fbq==='function')fbq('track','Lead');">
 
 <svg viewBox="0 0 24 24">
-<path d="M21.9 3.2 18.7 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4.2z"/>
+<path d="M21.9 3.2 18.7 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4.2z"/>
 </svg>
-
-Join Telegram Channel
+JOIN TELEGRAM
 </a>
 
-<!-- SESSION TIMER: REAL DEADLINE ONLY -->
+<div class="timer-title">SESSION TIMER</div>
+
 <div class="timer">
 <div class="time-box">
-<span id="minutes">--</span>
-<small>MIN</small>
+<span id="minutes">05</span>
+<small>MINUTES</small>
 </div>
-
 <div class="colon">:</div>
-
 <div class="time-box">
-<span id="seconds">--</span>
-<small>SEC</small>
+<span id="seconds">00</span>
+<small>SECONDS</small>
 </div>
 </div>
 
-<script>
-// Set a genuine session deadline here if applicable.
-// Until configured, no countdown is displayed.
-const deadline = null;
+<p id="timer-status" style="font-size:12px;color:#aaa"></p>
+</div>
 
-if(deadline){
-function updateTimer(){
-let remaining = Math.max(0,deadline-Date.now());
-document.getElementById("minutes").textContent =
-String(Math.floor(remaining/60000)).padStart(2,"0");
-document.getElementById("seconds").textContent =
-String(Math.floor((remaining%60000)/1000)).padStart(2,"0");
-}
-updateTimer();
-setInterval(updateTimer,1000);
-}else{
-document.querySelector(".timer").style.display="none";
-}
-</script>
-
-<!-- FOOTER LINKS: ADD REAL POLICY PAGE URLS -->
 <div class="footer">
 <a href="privacy.html">Privacy Policy</a>
-<a href="terms.html">Terms & Conditions</a>
+<a href="terms.html">Terms</a>
 <a href="disclaimer.html">Disclaimer</a>
-<br>
-<a href="contact.html">Contact Us</a>
-</div>
+<a href="contact.html">Contact</a>
 
 <div class="copyright">
-© 2026 TH Gold Signals. All rights reserved.
+©️ 2026 TH Gold Signals. All Rights Reserved.
 </div>
 
 <div class="ads">
 Ads Managed By
 <a href="https://t.me/+60VgI7emtM83ZGY9"
-target="_blank" rel="noopener noreferrer">
+target="_blank"
+rel="noopener noreferrer">
 <strong>YASH ADS</strong>
 </a>
 </div>
+</div>
 
 </div>
+
+<script>
+const duration = 5 * 60 * 1000;
+const endTime = Date.now() + duration;
+
+function updateTimer(){
+const remaining = Math.max(0,endTime-Date.now());
+const mins = Math.floor(remaining/60000);
+const secs = Math.floor((remaining%60000)/1000);
+
+document.getElementById("minutes").textContent =
+String(mins).padStart(2,"0");
+
+document.getElementById("seconds").textContent =
+String(secs).padStart(2,"0");
+
+if(remaining <= 0){
+document.getElementById("timer-status").textContent =
+"Session timer completed.";
+clearInterval(timerInterval);
+}
+}
+
+updateTimer();
+const timerInterval = setInterval(updateTimer,250);
+</script>
+
 </body>
 </html>
